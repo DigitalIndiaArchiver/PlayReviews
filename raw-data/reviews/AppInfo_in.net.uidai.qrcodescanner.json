@@ -5,17 +5,17 @@
     "summary": "Aadhaar QR Code Scanner is UIDAI\u2019s approved app to validate aadhaar QR Code.",
     "installs": "1,000,000+",
     "minInstalls": 1000000,
-    "maxInstalls": 4067476,
-    "score": 3.6253822,
-    "scoreText": "3.6",
-    "ratings": 6549,
+    "maxInstalls": 4488258,
+    "score": 3.6870344,
+    "scoreText": "3.7",
+    "ratings": 6647,
     "reviews": "http://gplayapi.cashlessconsumer.in/api/apps/in.net.uidai.qrcodescanner/reviews",
     "histogram": {
-        "1": 1731,
-        "2": 309,
-        "3": 319,
-        "4": 500,
-        "5": 3684
+        "1": 1653,
+        "2": 316,
+        "3": 306,
+        "4": 544,
+        "5": 3822
     },
     "price": 0,
     "free": true,
@@ -59,9 +59,9 @@
     "comments": [
         "Scanning timed out showing everytime app not working. Don't know this app is not working or someone hacked my phone who doesn't want me to see any result. Intentionally interfering in my work. What is the reason?",
         "After Scanning from a from distance it's working. get out from the app and try again, then it will work. \u2764\ufe0f",
-        "I rated 1 star because there is no option for zero... Worst app I have ever used... Scanned time out showing every time....",
         "Doesn't work at all. Tried every possible way to scan. Poor app.",
-        "Not able to scan .. tried several times.. Waste of time"
+        "Works, but takes too much time and mostly gets failed. Uninstalled !",
+        "I rated 1 star because there is no option for zero... Worst app I have ever used... Scanned time out showing every time...."
     ],
     "preregister": false,
     "earlyAccessEnabled": false,

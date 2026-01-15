@@ -3,12 +3,6 @@
         "sharedData": [],
         "collectedData": [
             {
-                "data": "Files and docs",
-                "optional": true,
-                "purpose": "App functionality",
-                "type": "Files and docs"
-            },
-            {
                 "data": "Name",
                 "optional": false,
                 "purpose": "App functionality, Fraud prevention, security, and compliance, Account management",
@@ -25,6 +19,12 @@
                 "optional": false,
                 "purpose": "App functionality, Fraud prevention, security, and compliance, Account management",
                 "type": "Personal info"
+            },
+            {
+                "data": "Files and docs",
+                "optional": true,
+                "purpose": "App functionality",
+                "type": "Files and docs"
             }
         ],
         "securityPractices": [

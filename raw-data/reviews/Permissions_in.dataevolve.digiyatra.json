@@ -2,34 +2,34 @@
     "results": [
         {
             "permission": "modify or delete the contents of your USB storage",
-            "type": "Photos/Media/Files"
-        },
-        {
-            "permission": "read the contents of your USB storage",
-            "type": "Photos/Media/Files"
-        },
-        {
-            "permission": "modify or delete the contents of your USB storage",
             "type": "Storage"
         },
         {
             "permission": "read the contents of your USB storage",
             "type": "Storage"
-        },
-        {
-            "permission": "view Wi-Fi connections",
-            "type": "Wi-Fi connection information"
         },
         {
             "permission": "record audio",
             "type": "Microphone"
         },
         {
+            "permission": "modify or delete the contents of your USB storage",
+            "type": "Photos/Media/Files"
+        },
+        {
+            "permission": "read the contents of your USB storage",
+            "type": "Photos/Media/Files"
+        },
+        {
+            "permission": "view Wi-Fi connections",
+            "type": "Wi-Fi connection information"
+        },
+        {
             "permission": "take pictures and videos",
             "type": "Camera"
         },
         {
-            "permission": "Google Play license check",
+            "permission": "view network connections",
             "type": "Other"
         },
         {
@@ -41,11 +41,11 @@
             "type": "Other"
         },
         {
-            "permission": "view network connections",
+            "permission": "control Near Field Communication",
             "type": "Other"
         },
         {
-            "permission": "control Near Field Communication",
+            "permission": "Google Play license check",
             "type": "Other"
         }
     ]
